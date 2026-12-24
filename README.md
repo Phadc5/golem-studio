@@ -37,9 +37,10 @@
 
 ---
 
-## 🆕 Novidades da versão atual
+<!-- AUTO:NOVIDADES:INICIO -->
+## 🆕 Novidades da versão atual — 0.11.0
 
-> 📌 Esta seção é atualizada a cada versão nova, junto com a publicação: o que chegou, o que foi arrumado e os bugs corrigidos daquela versão entram aqui. A versão de hoje é a do selo no topo desta página.
+> 🤖 Esta seção se atualiza sozinha: um robô lê o `atualizacao.json` deste repositório de hora em hora (e na hora em que sai versão nova) e reescreve as novidades aqui. A versão de hoje é a do selo no topo.
 
 ### ✨ O que chegou na 0.11.0 — a atualização do "tudo editável"
 
@@ -57,6 +58,7 @@
 - 🧹 Tela mais limpa: saíram as faixas que ocupavam o topo sem ajudar.
 - 💬 A legenda não fica mais muda sem explicação: se algo der errado, o painel mostra o status e o erro; ela para ao ocultar/remover a fonte ou trocar de cena, e tenta voltar sozinha com espera crescente.
 - ⌨️ Atalho repetido não sobrescreve o outro em silêncio: o conflito é avisado antes de trocar.
+<!-- AUTO:NOVIDADES:FIM -->
 
 ---
 
