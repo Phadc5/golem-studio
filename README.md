@@ -9,6 +9,52 @@ outras plataformas) com ffmpeg.
 **Criado por Pedrão_PH.** Licença MIT (veja [LICENSE](LICENSE)).
 Versão atual do aplicativo: **0.11.0**.
 
+## Download (Windows) — Golem Studio 0.11.0
+
+Estúdio de live gratuito para Windows: cenas animadas (Estamos começando,
+Já volto, Entrada, Encerrando), fontes editáveis, compartilhamento de
+tela e janela, câmera, microfone, soundboard, alertas, quiz no chat
+durante a pausa e transmissão RTMP (Twitch, YouTube, TikTok e outras)
+com ffmpeg — janela própria, sem navegador.
+
+**Download público do instalador (versão 0.11.0, com `GolemStudio.exe`)**
+— baixe as 4 partes da pasta [download/](download/):
+[parte 1 de 4](download/GolemStudio-0.11.0-Instalador.zip.b64.parte1de4),
+[parte 2 de 4](download/GolemStudio-0.11.0-Instalador.zip.b64.parte2de4),
+[parte 3 de 4](download/GolemStudio-0.11.0-Instalador.zip.b64.parte3de4) e
+[parte 4 de 4](download/GolemStudio-0.11.0-Instalador.zip.b64.parte4de4)
+(links diretos em
+`https://raw.githubusercontent.com/Phadc5/golem-studio/main/download/` +
+nome do arquivo).
+
+O instalador vai codificado em base64 (`.zip.b64`, em partes pelo limite
+de tamanho da publicação), o mesmo formato dos pacotes de atualização
+deste repositório, porque a integração de publicação só aceita arquivos
+de texto. Para instalar, no PowerShell, na pasta onde as partes foram
+baixadas:
+
+```powershell
+$b64 = (Get-Content -Raw GolemStudio-0.11.0-Instalador.zip.b64.parte1de4) + (Get-Content -Raw GolemStudio-0.11.0-Instalador.zip.b64.parte2de4) + (Get-Content -Raw GolemStudio-0.11.0-Instalador.zip.b64.parte3de4) + (Get-Content -Raw GolemStudio-0.11.0-Instalador.zip.b64.parte4de4)
+[IO.File]::WriteAllBytes("$PWD\GolemStudio-0.11.0-Instalador.zip", [Convert]::FromBase64String($b64))
+Get-FileHash GolemStudio-0.11.0-Instalador.zip -Algorithm SHA256
+```
+
+SHA-256 do zip decodificado (confira antes de usar):
+
+```text
+8ba981d353b1c03327165741f639a0eab0fdfb432bf6d15c82fb0a6a67ab5089
+```
+
+Depois extraia o zip e dê dois cliques em `Instalar Golem Studio.bat`.
+Mudanças no sistema: o instalador copia o app para
+`%USERPROFILE%\GolemStudio`, cria o atalho "Golem Studio" na Área de
+Trabalho e, só se faltarem, instala Node.js LTS e ffmpeg gratuitos via
+`winget`. Nada além disso. Para desinstalar: feche o app, apague
+`%USERPROFILE%\GolemStudio` e o atalho; Node.js/ffmpeg podem ser
+removidos em Configurações > Aplicativos. Política de privacidade:
+[PRIVACY.md](PRIVACY.md). Code signing policy:
+[CODE_SIGNING_POLICY.md](CODE_SIGNING_POLICY.md) (seção abaixo).
+
 ## Como funciona
 
 - **Motor** (`src/payload/`): servidor Node.js sem dependências externas
@@ -102,10 +148,39 @@ aplicativo confere esse resumo antes de aplicar qualquer atualização.
 
 ## Privacidade
 
+Política completa: [PRIVACY.md](PRIVACY.md).
+
 O Golem Studio roda localmente. Chave de transmissão (RTMP), chave Pix e
 demais ajustes ficam só no computador de quem usa (arquivo de configuração
 local) — nada disso é enviado para este repositório nem para terceiros. A
 transmissão vai direto do seu PC para a plataforma que você escolher.
+
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io/),
+certificate by [SignPath Foundation](https://signpath.org/).
+
+Status: the application to the SignPath Foundation free code-signing
+program for open-source projects is in preparation; signing is not yet
+active and current downloads are unsigned (see the SmartScreen note
+above). The attribution above is the policy that applies to releases
+signed under that program once approved.
+
+- Authors (committers): [Phadc5](https://github.com/Phadc5) (Pedrão_PH)
+- Reviewers: [Phadc5](https://github.com/Phadc5) (Pedrão_PH) — every
+  change proposed by non-committers is reviewed by the maintainer before
+  merging.
+- Approvers: [Phadc5](https://github.com/Phadc5) (Pedrão_PH) — every
+  signing request is approved manually, one by one, after checking the
+  version, source commit and SHA-256. No automatic signing approval.
+
+Committers and reviewers: [Phadc5](https://github.com/Phadc5).
+Approvers: [Phadc5](https://github.com/Phadc5).
+
+Full policy: [CODE_SIGNING_POLICY.md](CODE_SIGNING_POLICY.md).
+Privacy policy: [PRIVACY.md](PRIVACY.md) — this program will not transfer
+any information to other networked systems unless specifically requested
+by the user or the person installing or operating it.
 
 ## Licença
 
