@@ -1,8 +1,8 @@
 {
-  "version": "0.10.12",
-  "url": "https://raw.githubusercontent.com/Phadc5/golem-studio/main/atualizacoes/GolemStudio-0.10.12.zip.b64",
+  "version": "0.10.13",
+  "url": "https://raw.githubusercontent.com/Phadc5/golem-studio/main/atualizacoes/GolemStudio-0.10.13.zip.b64",
   "encoding": "base64",
-  "sha256": "f4a50e1be93c02b6f78a90b2e0503b84860848d66f016e7cb277a7356aa8b27a",
-  "size": 2153679,
-  "notes": "Faixa de novidades com X para fechar e botao para minimizar/recolher; estado lembrado ao reabrir"
+  "sha256": "157599970e77b7276ef24762a85c8cee066644cd4523ca34fa6941bfdf277185",
+  "size": 2161280,
+  "notes": "Compartilhar tela lista todas as janelas abertas, inclusive minimizadas e de outra area de trabalho, com icone quando nao ha miniatura; compartilhar minimizada abre ela de novo"
 }
