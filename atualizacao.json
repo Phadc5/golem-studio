@@ -1,8 +1,8 @@
 {
-  "version": "0.10.13",
-  "url": "https://raw.githubusercontent.com/Phadc5/golem-studio/main/atualizacoes/GolemStudio-0.10.13.zip.b64",
+  "version": "0.11.0",
+  "url": "https://raw.githubusercontent.com/Phadc5/golem-studio/main/atualizacoes/GolemStudio-0.11.0.zip.b64",
   "encoding": "base64",
-  "sha256": "157599970e77b7276ef24762a85c8cee066644cd4523ca34fa6941bfdf277185",
-  "size": 2161280,
-  "notes": "Compartilhar tela lista todas as janelas abertas, inclusive minimizadas e de outra area de trabalho, com icone quando nao ha miniatura; compartilhar minimizada abre ela de novo"
+  "sha256": "144ee6f3a458f7b03c4cfba9af451aac58585933c932b2b4c66aa9d1e8515e6c",
+  "size": 3807192,
+  "notes": "Atualizacao unica: texto editavel completo, legenda honesta, letreiro/nome editaveis, alertas TTS moveis, QR Pix, widgets editaveis, soundboard com 36 sons reais, atalhos para tudo"
 }
