@@ -1,8 +1,8 @@
 {
-  "version": "0.10.10",
-  "url": "https://raw.githubusercontent.com/Phadc5/golem-studio/main/atualizacoes/GolemStudio-0.10.10.zip.b64",
+  "version": "0.10.11",
+  "url": "https://raw.githubusercontent.com/Phadc5/golem-studio/main/atualizacoes/GolemStudio-0.10.11.zip.b64",
   "encoding": "base64",
-  "sha256": "fa39a546fa49e1c7223c97e2f66c5eda5eff7abcaf11fd752b4cc60d8f6e764e",
-  "size": 2150709,
-  "notes": "Correcoes da auditoria: tela obrigatoria de atualizacao reconstruida, pasta nao fica aberta na rede local, protecao de origem, chave RTMP mascarada no registro, 720p60 de verdade, atualizacao mais segura"
+  "sha256": "e3d281445e1e5c68796f3a1f1aeffc0df69521657fd87f4fb686c264d6b75102",
+  "size": 2152335,
+  "notes": "Correcoes do teste de primeira vez: primeira abertura mais clara, cenas e botoes conferidos"
 }
