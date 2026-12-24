@@ -1,0 +1,1 @@
+{"description":"Casca nativa Windows do Golem Studio (Neutralinojs/WebView2). criado por Pedrão_PH","devDependencies":{"@neutralinojs/neu":"11.8.0"},"name":"golem-studio-app","private":true,"scripts":{"build":"neu build --release","run":"neu run","update":"neu update"},"version":"0.2.0"}
