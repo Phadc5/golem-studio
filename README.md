@@ -6,9 +6,11 @@
 
 **Sem navegador. Sem gambiarra. Com a cara do Golem: vermelho, roxo e preto.**
 
-![Versão atual](https://img.shields.io/badge/vers%C3%A3o%20atual-0.11.0-dc2626?style=for-the-badge)
+![Versão atual](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPhadc5%2Fgolem-studio%2Fmain%2Fatualizacao.json&query=%24.version&label=vers%C3%A3o%20atual&color=dc2626&style=for-the-badge)
 ![Plataforma](https://img.shields.io/badge/plataforma-Windows-7c3aed?style=for-the-badge)
 ![Atualização](https://img.shields.io/badge/atualiza%C3%A7%C3%A3o-autom%C3%A1tica-16a34a?style=for-the-badge)
+
+<sub>🔄 O selo de versão acima lê direto do `atualizacao.json` deste repositório: quando sai versão nova, ele mostra a nova sozinho, sem precisar editar esta página.</sub>
 
 ### ✍️ criado por **Pedrão_PH**
 
@@ -22,7 +24,9 @@
 
 ## 📌 Índice
 
+- [🆕 Novidades da versão atual](#-novidades-da-versão-atual)
 - [🎯 O que é](#-o-que-é)
+- [📸 Telas do aplicativo](#-telas-do-aplicativo)
 - [👥 Para quem é](#-para-quem-é)
 - [✨ Recursos detalhados](#-recursos-detalhados)
 - [⬇️ Como instalar](#️-como-instalar)
@@ -30,6 +34,29 @@
 - [🛡️ Aviso do Windows na primeira instalação](#️-aviso-do-windows-na-primeira-instalação-smartscreen)
 - [❓ Perguntas frequentes](#-perguntas-frequentes)
 - [✍️ Crédito](#️-crédito)
+
+---
+
+## 🆕 Novidades da versão atual
+
+> 📌 Esta seção é atualizada a cada versão nova, junto com a publicação: o que chegou, o que foi arrumado e os bugs corrigidos daquela versão entram aqui. A versão de hoje é a do selo no topo desta página.
+
+### ✨ O que chegou na 0.11.0 — a atualização do "tudo editável"
+
+- 📝 **Texto na tela completo**: várias linhas, tamanho, roda de cor e amostras, efeitos (sombra, contorno, neon, degradê, caixa), 10 fontes, negrito/itálico, alinhamento e fundo com cor e opacidade.
+- 💬 **Legenda automática de verdade**: status e erro aparecem no painel, tamanho/cor/fundo ajustáveis e texto manual de reserva.
+- 📜 **Letreiro rolando e nome na tela editáveis**: texto, velocidade, direção, cores, fonte, faixa e pausar; título/subtítulo, escala, opacidade e repetir a animação.
+- 🎯 **Tudo de quem entra na live editável**: meta, contagem (pausar, +1min, texto final), ranking, alerta, chat na tela, relógio/timer, contador e enquete — tudo fica salvo na cena.
+- 🔔 **Alertas do Golem TTS móveis**: arraste na prévia para onde quiser e redimensione com a roda do mouse; fica salvo ao reabrir.
+- 💚 **QR Code Pix / LivePix** ao lado do QR do Discord: link de resgate, chave Pix ou copia e cola. A chave fica mascarada, só neste PC, e não vai na exportação de cenas.
+- 🔊 **Soundboard no começo de Ferramentas**: 36 sons reais, parar todos de uma vez e som personalizado removível.
+- ⌨️ **Tecla de atalho para tudo**: 133 ações logo no começo dos Ajustes, com busca, F1–F12, espaço, setas e combinações — ou deixe sem tecla, se preferir.
+
+### 🔧 O que foi arrumado e bugs corrigidos
+
+- 🧹 Tela mais limpa: saíram as faixas que ocupavam o topo sem ajudar.
+- 💬 A legenda não fica mais muda sem explicação: se algo der errado, o painel mostra o status e o erro; ela para ao ocultar/remover a fonte ou trocar de cena, e tenta voltar sozinha com espera crescente.
+- ⌨️ Atalho repetido não sobrescreve o outro em silêncio: o conflito é avisado antes de trocar.
 
 ---
 
@@ -138,6 +165,26 @@ O Studio conversa com o **Golem TTS**: chat, presentes e estatísticas aparecem 
 
 ---
 
+## 📸 Telas do aplicativo
+
+<div align="center">
+
+<img src="imagens/studio-fontes.svg" alt="Tela real do Golem Studio: Fontes" width="920">
+
+<sub>➕ <b>Fontes</b> — câmera, tela/janela/jogo, imagem, vídeo, texto, letreiro, nome na tela e legenda automática, tudo editável.</sub>
+
+<img src="imagens/studio-ferramentas.svg" alt="Tela real do Golem Studio: Ferramentas e soundboard" width="920">
+
+<sub>🧰 <b>Ferramentas</b> — o soundboard com 36 sons reais logo no começo, com volume geral e parar todos.</sub>
+
+<img src="imagens/studio-ajustes.svg" alt="Tela real do Golem Studio: Ajustes e teclas de atalho" width="920">
+
+<sub>⚙️ <b>Ajustes</b> — teclas de atalho para tudo, logo no primeiro card, com busca e aviso de conflito.</sub>
+
+</div>
+
+---
+
 ## ⬇️ Como instalar
 
 1. 📥 Baixe o **instalador do Golem Studio**
@@ -213,6 +260,6 @@ Não. É falta de assinatura digital paga e de reputação de programa novo — 
 
 **criado por Pedrão_PH** · para as lives do Golem_Sinistro
 
-<sub>Versão atual: **0.11.0** · Atualização automática por este repositório</sub>
+<sub>Versão atual: a do selo no topo desta página, lida direto do `atualizacao.json` · Atualização automática por este repositório</sub>
 
 </div>
